@@ -43,7 +43,7 @@ class MainActivity : Activity() {
         passwordInput = EditText(this).apply {
             hint = "Пароль для внешнего приложения"
             inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_PASSWORD
-            singleLine = true
+            isSingleLine = true
         }
 
         statusText = TextView(this).apply {
