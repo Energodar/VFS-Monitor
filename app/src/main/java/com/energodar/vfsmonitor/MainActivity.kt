@@ -36,7 +36,7 @@ class MainActivity : Activity() {
         emailInput = EditText(this).apply {
             hint = "Полный адрес Mail.ru"
             inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_EMAIL_ADDRESS
-            singleLine = true
+            isSingleLine = true
             setText(prefs.getString("email", ""))
         }
 
@@ -171,7 +171,10 @@ class MainActivity : Activity() {
                     if (store.isConnected) store.close()
                 }
             } catch (e: Exception) {
-                val root = generateSequence(e) { it.cause }.last()
+                var root: Throwable = e
+                while (root.cause != null) {
+                    root = root.cause!!
+                }
                 "Не удалось подключиться. Проверь адрес, пароль приложения и доступ IMAP. Подробность: ${root.javaClass.simpleName}"
             }
             runOnUiThread {
