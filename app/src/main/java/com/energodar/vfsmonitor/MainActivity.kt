@@ -1,4 +1,4 @@
-package com.energ odar.vfsmonitor
+package com.energodar.vfsmonitor
 
 import android.app.Activity
 import android.os.Bundle
