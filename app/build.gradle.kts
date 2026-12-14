@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.energ odar.vfsmonitor".replace(" ", "")
+    namespace = "com.energodar.vfsmonitor"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.energ odar.vfsmonitor".replace(" ", "")
+        applicationId = "com.energodar.vfsmonitor"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
