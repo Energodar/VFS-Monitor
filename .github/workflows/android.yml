@@ -1,4 +1,4 @@
-name: Android APK - build validation
+name: Android APK - build validation v2
 
 on:
   push:
