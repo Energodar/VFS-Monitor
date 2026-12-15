@@ -57,7 +57,7 @@ object InvitationDetector {
             )
         }
 
-        if (senderLooksLikeVfs || subject.contains("vfs") || body.contains("vfs")) {
+        if (senderLooksLikeVfs || subject.contains("vfs")) {
             return Classification(
                 Decision.REVIEW,
                 "Есть признаки связи с VFS, но недостаточно данных для подтверждения приглашения."
